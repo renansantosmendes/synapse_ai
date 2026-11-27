@@ -1,5 +1,7 @@
 # SynapseAI Solutions - GitHub Pages
 
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white)
+
 Site institucional da SynapseAI Solutions - IA Generativa Vertical para Finanças, Saúde e Educação.
 
 ## 📁 Estrutura do Projeto
@@ -123,3 +125,11 @@ SynapseAI Solutions - IA Generativa Vertical
 ---
 
 **Última atualização:** 2024
+
+## Architecture overview
+
+```mermaid
+flowchart LR
+    repo["synapse_ai"]
+    repo --> d0["assets/"]
+```
